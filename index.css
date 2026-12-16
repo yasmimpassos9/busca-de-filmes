@@ -1,0 +1,45 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: system-ui, sans-serif;
+  background: #14141f;
+  color: #f4f4f8;
+}
+
+.container { max-width: 960px; margin: 0 auto; padding: 32px 16px; text-align: center; }
+
+.busca { display: flex; gap: 8px; max-width: 520px; margin: 24px auto; }
+
+.busca input {
+  flex: 1;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #44445a;
+  border-radius: 8px;
+  background: #1f1f2e;
+  color: inherit;
+  font-size: 1rem;
+}
+
+.busca button {
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  background: #f5c518;
+  color: #14141f;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.busca button:disabled { opacity: 0.6; cursor: wait; }
+
+.mensagem { margin: 16px 0; }
+.erro { color: #ff8a8a; }
+
+.lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 20px; }
+
+.card { background: #1f1f2e; border-radius: 10px; overflow: hidden; padding-bottom: 12px; }
+.card img, .sem-poster { width: 100%; aspect-ratio: 2 / 3; object-fit: cover; }
+.sem-poster { display: flex; align-items: center; justify-content: center; background: #2c2c40; }
+.card h2 { font-size: 1rem; margin: 10px 8px 4px; }
+.card p { color: #b5b5c8; font-size: 0.9rem; }
